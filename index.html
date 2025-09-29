@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookStore - Cửa hàng sách trực tuyến</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <h1>BookStore</h1>
+          </div>
+
+          <nav class="nav">
+            <a href="#" class="nav-link">Trang chủ</a>
+            <a href="#" class="nav-link">Sách mới</a>
+            <a href="#" class="nav-link">Bestseller</a>
+            <a href="#" class="nav-link">Thể loại</a>
+            <a href="#" class="nav-link">Khuyến mãi</a>
+          </nav>
+
+          <div class="search-bar">
+            <input
+              type="search"
+              placeholder="Tìm kiếm sách..."
+              class="search-input"
+            />
+            <button class="search-btn">🔍</button>
+          </div>
+
+          <div class="header-actions">
+            <button class="action-btn">❤️</button>
+            <button class="action-btn">👤</button>
+            <button class="action-btn cart-btn">
+              🛒
+              <span class="cart-badge">3</span>
+            </button>
+            <button class="mobile-menu-btn">☰</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              Khám phá thế giới
+              <span class="hero-highlight">tri thức</span>
+            </h1>
+            <p class="hero-description">
+              Hàng nghìn cuốn sách từ các tác giả nổi tiếng, với mức giá ưu đãi
+              nhất. Giao hàng nhanh chóng và dịch vụ chăm sóc khách hàng tuyệt
+              vời.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary">Mua sắm ngay</button>
+              <button class="btn btn-outline">Khám phá sách mới</button>
+            </div>
+            <div class="hero-features">
+              <div class="feature">
+                <span class="feature-icon">✓</span>
+                <span>Giao hàng miễn phí</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">✓</span>
+                <span>Đổi trả 30 ngày</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1645363167490-0d3337a3f477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYm9va3MlMjBsaXRlcmF0dXJlfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Sách kinh điển"
+            />
+            <div class="hero-stats">
+              <div class="stats-number">10,000+</div>
+              <div class="stats-text">Đầu sách</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Danh mục sách</h2>
+          <p class="section-description">
+            Tìm kiếm theo thể loại yêu thích của bạn
+          </p>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1663868289880-2cda6279543f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxyb21hbmNlJTIwbm92ZWwlMjBib29rc3xlbnwxfHx8fDE3NTg2MDcwNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Tiểu thuyết"
+            />
+            <div class="category-overlay">
+              <h3>Tiểu thuyết</h3>
+              <p>2,345 sách</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1629237213606-4d894c8af292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwZmljdGlvbiUyMGJvb2tzfGVufDF8fHx8MTc1ODU4MDgzNnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Khoa học viễn tưởng"
+            />
+            <div class="category-overlay">
+              <h3>Khoa học viễn tưởng</h3>
+              <p>856 sách</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1755621653967-84b9fd6ccd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxidXNpbmVzcyUyMGJvb2tzJTIwc3RhY2t8ZW58MXx8fHwxNzU4NjM1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Kinh doanh"
+            />
+            <div class="category-overlay">
+              <h3>Kinh doanh</h3>
+              <p>1,234 sách</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1698954634383-eba274a1b1c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxteXN0ZXJ5JTIwdGhyaWxsZXIlMjBib29rc3xlbnwxfHx8fDE3NTg1NTY5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Trinh thám"
+            />
+            <div class="category-overlay">
+              <h3>Trinh thám</h3>
+              <p>678 sách</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1631486676757-4f5ade178282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxjaGlsZHJlbiUyMGJvb2tzJTIwY29sb3JmdWx8ZW58MXx8fHwxNzU4NTk2MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Thiếu nhi"
+            />
+            <div class="category-overlay">
+              <h3>Thiếu nhi</h3>
+              <p>1,567 sách</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1645363167490-0d3337a3f477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYm9va3MlMjBsaXRlcmF0dXJlfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Văn học cổ điển"
+            />
+            <div class="category-overlay">
+              <h3>Văn học cổ điển</h3>
+              <p>432 sách</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sách bán chạy</h2>
+          <p class="section-description">
+            Top những cuốn sách được độc giả ưa chuộng nhất trong tháng
+          </p>
+        </div>
+        <div class="bestsellers-list">
+          <div class="bestseller-item">
+            <div class="bestseller-rank">#1</div>
+            <img
+              src="https://images.unsplash.com/photo-1629237213606-4d894c8af292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwZmljdGlvbiUyMGJvb2tzfGVufDF8fHx8MTc1ODU4MDgzNnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Bestseller 1"
+            />
+            <div class="bestseller-info">
+              <h4>Dune: Đồi Cát</h4>
+              <p>Frank Herbert</p>
+              <div class="bestseller-stats">
+                <span class="sales">Đã bán: 1,234 bản</span>
+                <span class="price">189,000đ</span>
+              </div>
+            </div>
+          </div>
+          <div class="bestseller-item">
+            <div class="bestseller-rank">#2</div>
+            <img
+              src="https://images.unsplash.com/photo-1663868289880-2cda6279543f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxyb21hbmNlJTIwbm92ZWwlMjBib29rc3xlbnwxfHx8fDE3NTg2MDcwNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Bestseller 2"
+            />
+            <div class="bestseller-info">
+              <h4>Tôi Thấy Hoa Vàng Trên Cỏ Xanh</h4>
+              <p>Nguyễn Nhật Ánh</p>
+              <div class="bestseller-stats">
+                <span class="sales">Đã bán: 987 bản</span>
+                <span class="price">89,000đ</span>
+              </div>
+            </div>
+          </div>
+          <div class="bestseller-item">
+            <div class="bestseller-rank">#3</div>
+            <img
+              src="https://images.unsplash.com/photo-1645363167490-0d3337a3f477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYm9va3MlMjBsaXRlcmF0dXJlfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Bestseller 3"
+            />
+            <div class="bestseller-info">
+              <h4>Đắc Nhân Tâm</h4>
+              <p>Dale Carnegie</p>
+              <div class="bestseller-stats">
+                <span class="sales">Đã bán: 756 bản</span>
+                <span class="price">99,000đ</span>
+              </div>
+            </div>
+          </div>
+          <div class="bestseller-item">
+            <div class="bestseller-rank">#4</div>
+            <img
+              src="https://images.unsplash.com/photo-1755621653967-84b9fd6ccd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxidXNpbmVzcyUyMGJvb2tzJTIwc3RhY2t8ZW58MXx8fHwxNzU4NjM1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Bestseller 4"
+            />
+            <div class="bestseller-info">
+              <h4>Nghĩ Giàu Làm Giàu</h4>
+              <p>Napoleon Hill</p>
+              <div class="bestseller-stats">
+                <span class="sales">Đã bán: 623 bản</span>
+                <span class="price">159,000đ</span>
+              </div>
+            </div>
+          </div>
+          <div class="bestseller-item">
+            <div class="bestseller-rank">#5</div>
+            <img
+              src="https://images.unsplash.com/photo-1698954634383-eba274a1b1c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxteXN0ZXJ5JTIwdGhyaWxsZXIlMjBib29rc3xlbnwxfHx8fDE3NTg1NTY5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Bestseller 5"
+            />
+            <div class="bestseller-info">
+              <h4>Sherlock Holmes: Chó Săn Baskerville</h4>
+              <p>Arthur Conan Doyle</p>
+              <div class="bestseller-stats">
+                <span class="sales">Đã bán: 445 bản</span>
+                <span class="price">129,000đ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Books Section -->
+    <section class="books">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sách nổi bật</h2>
+          <p class="section-description">
+            Khám phá bộ sưu tập sách được yêu thích nhất từ các thể loại khác
+            nhau
+          </p>
+        </div>
+        <div class="books-grid">
+          <!-- Book Card 1 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1629237213606-4d894c8af292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwZmljdGlvbiUyMGJvb2tzfGVufDF8fHx8MTc1ODU4MDgzNnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Dune: Đồi Cát"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+                <span class="badge badge-bestseller">Bestseller</span>
+                <span class="badge badge-discount">-24%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Khoa học viễn tưởng</p>
+              <h3 class="book-title">Dune: Đồi Cát</h3>
+              <p class="book-author">bởi Frank Herbert</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(1,234)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">189,000đ</span>
+                  <span class="original-price">249,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 2 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1663868289880-2cda6279543f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxyb21hbmNlJTIwbm92ZWwlMjBib29rc3xlbnwxfHx8fDE3NTg2MDcwNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Tôi Thấy Hoa Vàng Trên Cỏ Xanh"
+              />
+              <div class="book-badges">
+                <span class="badge badge-bestseller">Bestseller</span>
+                <span class="badge badge-discount">-26%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Tiểu thuyết</p>
+              <h3 class="book-title">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</h3>
+              <p class="book-author">bởi Nguyễn Nhật Ánh</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(2,156)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">89,000đ</span>
+                  <span class="original-price">120,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 3 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1755621653967-84b9fd6ccd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxidXNpbmVzcyUyMGJvb2tzJTIwc3RhY2t8ZW58MXx8fHwxNzU4NjM1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Nghĩ Giàu Làm Giàu"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Kinh doanh</p>
+              <h3 class="book-title">Nghĩ Giàu Làm Giàu</h3>
+              <p class="book-author">bởi Napoleon Hill</p>
+              <div class="book-rating">
+                <div class="stars">★★★★☆</div>
+                <span class="rating-count">(892)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">159,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 4 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1698954634383-eba274a1b1c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxteXN0ZXJ5JTIwdGhyaWxsZXIlMjBib29rc3xlbnwxfHx8fDE3NTg1NTY5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Sherlock Holmes"
+              />
+              <div class="book-badges">
+                <span class="badge badge-discount">-19%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Trinh thám</p>
+              <h3 class="book-title">Sherlock Holmes: Chó Săn Baskerville</h3>
+              <p class="book-author">bởi Arthur Conan Doyle</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(756)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">129,000đ</span>
+                  <span class="original-price">159,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 5 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1645363167490-0d3337a3f477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYm9va3MlMjBsaXRlcmF0dXJlfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Đắc Nhân Tâm"
+              />
+              <div class="book-badges">
+                <span class="badge badge-bestseller">Bestseller</span>
+                <span class="badge badge-discount">-29%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Phát triển bản thân</p>
+              <h3 class="book-title">Đắc Nhân Tâm</h3>
+              <p class="book-author">bởi Dale Carnegie</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(3,421)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">99,000đ</span>
+                  <span class="original-price">139,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 6 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1631486676757-4f5ade178282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxjaGlsZHJlbiUyMGJvb2tzJTIwY29sb3JmdWx8ZW58MXx8fHwxNzU4NTk2MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Truyện Kể Cho Con"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Thiếu nhi</p>
+              <h3 class="book-title">Truyện Kể Cho Con</h3>
+              <p class="book-author">bởi Nhiều tác giả</p>
+              <div class="book-rating">
+                <div class="stars">★★★★☆</div>
+                <span class="rating-count">(234)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">79,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 7 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1755188977089-3bb40306d57f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwbGl0ZXJhdHVyZSUyMGJvb2tzJTIwdmludGFnZXxlbnwxfHx8fDE3NTg2Mzg2NTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Chiến Tranh và Hòa Bình"
+              />
+              <div class="book-badges">
+                <span class="badge badge-bestseller">Bestseller</span>
+                <span class="badge badge-discount">-15%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Văn học cổ điển</p>
+              <h3 class="book-title">Chiến Tranh và Hòa Bình</h3>
+              <p class="book-author">bởi Leo Tolstoy</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(1,567)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">199,000đ</span>
+                  <span class="original-price">234,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 8 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1606994696727-2a30ce928908?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb29raW5nJTIwY29va2Jvb2slMjBraXRjaGVufGVufDF8fHx8MTc1ODcyNDI4N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Nghệ Thuật Nấu Ăn"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Ẩm thực</p>
+              <h3 class="book-title">Nghệ Thuật Nấu Ăn Việt Nam</h3>
+              <p class="book-author">bởi Chef Ngọc Minh</p>
+              <div class="book-rating">
+                <div class="stars">★★★★☆</div>
+                <span class="rating-count">(456)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">149,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 9 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1638443436690-db587cc66f12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwc3ljaG9sb2d5JTIwc2VsZiUyMGhlbHAlMjBib29rc3xlbnwxfHx8fDE3NTg3MjQyOTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Tâm Lý Học Hạnh Phúc"
+              />
+              <div class="book-badges">
+                <span class="badge badge-bestseller">Bestseller</span>
+                <span class="badge badge-discount">-22%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Tâm lý học</p>
+              <h3 class="book-title">Tâm Lý Học Hạnh Phúc</h3>
+              <p class="book-author">bởi Martin Seligman</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(892)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">139,000đ</span>
+                  <span class="original-price">179,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 10 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1621414154392-4eb9ee0b6f57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBndWlkZSUyMGJvb2tzJTIwbWFwc3xlbnwxfHx8fDE3NTg3MjQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Cẩm Nang Du Lịch"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+                <span class="badge badge-discount">-18%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Du lịch</p>
+              <h3 class="book-title">Cẩm Nang Du Lịch Việt Nam</h3>
+              <p class="book-author">bởi Lonely Planet</p>
+              <div class="book-rating">
+                <div class="stars">★★★★☆</div>
+                <span class="rating-count">(234)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">169,000đ</span>
+                  <span class="original-price">205,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 11 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1619878473858-ace2b236897c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3J5JTIwYmlvZ3JhcGh5JTIwYm9va3N8ZW58MXx8fHwxNzU4Njg1MjgyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Tiểu Sử Steve Jobs"
+              />
+              <div class="book-badges">
+                <span class="badge badge-bestseller">Bestseller</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Tiểu sử</p>
+              <h3 class="book-title">Steve Jobs: Tiểu Sử</h3>
+              <p class="book-author">bởi Walter Isaacson</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(1,234)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">219,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 12 -->
+          <div class="book-card">
+            <div class="book-image">
+              <img
+                src="https://images.unsplash.com/photo-1561981898-9c83401e4cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwb2V0cnklMjBsaXRlcmF0dXJlJTIwYm9va3N8ZW58MXx8fHwxNzU4NzI0MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Tuyển Tập Thơ Xuân Diệu"
+              />
+              <div class="book-badges">
+                <span class="badge badge-new">Mới</span>
+                <span class="badge badge-discount">-20%</span>
+              </div>
+              <button class="wishlist-btn">❤️</button>
+            </div>
+            <div class="book-info">
+              <p class="book-category">Thơ ca</p>
+              <h3 class="book-title">Tuyển Tập Thơ Xuân Diệu</h3>
+              <p class="book-author">bởi Xuân Diệu</p>
+              <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-count">(567)</span>
+              </div>
+              <div class="book-footer">
+                <div class="book-price">
+                  <span class="current-price">89,000đ</span>
+                  <span class="original-price">111,000đ</span>
+                </div>
+                <button class="add-to-cart-btn">🛒 Thêm</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-footer">
+          <button class="btn btn-primary">Xem thêm sách</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Khách hàng nói gì về chúng tôi</h2>
+          <p class="section-description">
+            Những phản hồi chân thực từ độc giả yêu thích BookStore
+          </p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-rating">★★★★★</div>
+            <blockquote class="review-text">
+              "BookStore có bộ sưu tập sách rất đa dạng và chất lượng. Tôi đã
+              mua rất nhiều cuốn sách ở đây và luôn hài lòng về dịch vụ giao
+              hàng nhanh chóng."
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">👤</div>
+              <div class="author-info">
+                <div class="author-name">Nguyễn Văn An</div>
+                <div class="author-title">Độc giả thường xuyên</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-rating">★★★★★</div>
+            <blockquote class="review-text">
+              "Giá cả hợp lý, sách luôn trong tình trạng tốt. Đặc biệt thích
+              phần sách thiếu nhi cho con tôi. Sẽ tiếp tục ủng hộ BookStore!"
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">👩</div>
+              <div class="author-info">
+                <div class="author-name">Trần Thị Bình</div>
+                <div class="author-title">Mẹ của 2 bé</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-rating">★★★★☆</div>
+            <blockquote class="review-text">
+              "Website dễ sử dụng, tìm kiếm sách rất tiện lợi. Hỗ trợ khách hàng
+              nhiệt tình. Chỉ mong có thêm nhiều sách nước ngoài hơn nữa."
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">👨</div>
+              <div class="author-info">
+                <div class="author-name">Lê Hoàng Nam</div>
+                <div class="author-title">Sinh viên đại học</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h2>Đăng ký nhận tin tức mới nhất</h2>
+            <p>
+              Nhận thông báo về sách mới, khuyến mãi đặc biệt và những bài
+              review sách hay nhất từ BookStore
+            </p>
+          </div>
+          <div class="newsletter-signup">
+            <div class="newsletter-form-large">
+              <input type="email" placeholder="Nhập địa chỉ email của bạn" />
+              <button class="btn btn-primary">Đăng ký ngay</button>
+            </div>
+            <p class="newsletter-note">
+              💌 Chúng tôi cam kết không spam và bảo vệ thông tin cá nhân của
+              bạn
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tin tức & Blog</h2>
+          <p class="section-description">
+            Khám phá những bài viết thú vị về văn học, tác giả và xu hướng đọc
+            sách
+          </p>
+        </div>
+        <div class="blog-grid">
+          <div class="blog-card featured">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsaWJyYXJ5JTIwYm9va3MlMjByZWFkaW5nfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="10 cuốn sách hay nhất năm 2024"
+              />
+              <div class="blog-badge">Nổi bật</div>
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Đánh giá</span>
+                <span class="blog-date">15/12/2024</span>
+              </div>
+              <h3 class="blog-title">
+                10 cuốn sách hay nhất năm 2024 không thể bỏ qua
+              </h3>
+              <p class="blog-excerpt">
+                Khám phá danh sách những cuốn sách được độc giả và giới phê bình
+                đánh giá cao nhất trong năm 2024, từ tiểu thuyết đến sách chuyên
+                môn...
+              </p>
+              <div class="blog-author">
+                <div class="author-avatar">✍️</div>
+                <span>Biên tập viên BookStore</span>
+              </div>
+            </div>
+          </div>
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwaGFiaXRzJTIwYm9va3N8ZW58MXx8fHwxNzU4NjM1OTYwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Cách xây dựng thói quen đọc sách"
+              />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Hướng dẫn</span>
+                <span class="blog-date">12/12/2024</span>
+              </div>
+              <h3 class="blog-title">
+                Cách xây dựng thói quen đọc sách hiệu quả
+              </h3>
+              <p class="blog-excerpt">
+                Những bí quyết giúp bạn duy trì thói quen đọc sách mỗi ngày và
+                tận hưởng hành trình khám phá tri thức...
+              </p>
+            </div>
+          </div>
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhdXRob3IlMjB3cml0aW5nJTIwYm9va3N8ZW58MXx8fHwxNzU4NjM1OTYwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Phỏng vấn tác giả"
+              />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Phỏng vấn</span>
+                <span class="blog-date">10/12/2024</span>
+              </div>
+              <h3 class="blog-title">
+                Phỏng vấn độc quyền: Nguyễn Nhật Ánh và hành trình sáng tác
+              </h3>
+              <p class="blog-excerpt">
+                Cuộc trò chuyện thân mật với nhà văn được yêu thích nhất Việt
+                Nam về quá trình sáng tác và nguồn cảm hứng...
+              </p>
+            </div>
+          </div>
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsaWJyYXJ5JTIwYm9va3MlMjByZWFkaW5nfGVufDF8fHx8MTc1ODYzNTk2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Xu hướng đọc sách 2024"
+              />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Xu hướng</span>
+                <span class="blog-date">08/12/2024</span>
+              </div>
+              <h3 class="blog-title">Xu hướng đọc sách điện tử năm 2024</h3>
+              <p class="blog-excerpt">
+                Phân tích sự phát triển của thị trường sách điện tử và những
+                thay đổi trong thói quen đọc của người Việt...
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="section-footer">
+          <button class="btn btn-outline">Xem tất cả bài viết</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3 class="footer-title">BookStore</h3>
+            <p class="footer-description">
+              Cửa hàng sách trực tuyến hàng đầu Việt Nam với hàng nghìn đầu sách
+              chất lượng cao, phục vụ độc giả trên toàn quốc.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link">📘</a>
+              <a href="#" class="social-link">📷</a>
+              <a href="#" class="social-link">🐦</a>
+              <a href="#" class="social-link">🎥</a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-subtitle">Liên kết nhanh</h4>
+            <ul class="footer-links">
+              <li><a href="#">Về chúng tôi</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách đổi trả</a></li>
+              <li><a href="#">Hướng dẫn mua hàng</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-subtitle">Danh mục</h4>
+            <ul class="footer-links">
+              <li><a href="#">Tiểu thuyết</a></li>
+              <li><a href="#">Kinh doanh</a></li>
+              <li><a href="#">Khoa học viễn tưởng</a></li>
+              <li><a href="#">Thiếu nhi</a></li>
+              <li><a href="#">Văn học cổ điển</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-subtitle">Liên hệ</h4>
+            <div class="contact-info">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <span>123 Đường ABC, Quận 1, TP.HCM</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <span>0123 456 789</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <span>info@bookstore.vn</span>
+              </div>
+            </div>
+            <div class="newsletter">
+              <h5>Đăng ký nhận tin</h5>
+              <div class="newsletter-form">
+                <input type="email" placeholder="Email của bạn" />
+                <button>Đăng ký</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 BookStore. Tất cả quyền được bảo lưu.</p>
+          <div class="footer-bottom-links">
+            <span>Thanh toán an toàn</span>
+            <span>Giao hàng toàn quốc</span>
+            <span>Hỗ trợ 24/7</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
